@@ -1,7 +1,12 @@
 @echo off
+chcp 65001 >nul
 cd /d "%~dp0"
-git pull origin main
-git add .
-git commit -m "Cap nhat anh %date% %time%"
-git push origin main
+
+echo Dang dong bo thu muc len GitHub...
+git add -A
+git commit -m "Dong bo anh %date% %time%"
+git push --force origin main
+
+echo.
+echo Hoan tat! GitHub da giong het thu muc tren may.
 pause
